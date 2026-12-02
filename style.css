@@ -17,10 +17,10 @@
         width: 100%;
         height: 100%;
         overflow-x: hidden;
-        background-color: #080808;
-        color: #fff;
+        background-color: #050505;
+        color: #be1a1a;
     }
-
+/* Header Styles */
     header{
         margin-top: 20px;
         position: fixed;
@@ -35,30 +35,67 @@
         align-items: center;
         z-index: 100;
     }
+/* Logo Styles */
 
-    logo{
-        font-size: 4rem;
+    .logo{
+        font-size: 3rem;
         font-weight: 1000;
-        color: #c02b0d;
+        color: #a24141b1;
         cursor: pointer;
         transition: 0.5s ease;
     }
 
-    logohover{
+    .logo:hover{
         transform: scale(1.1);
+        color: #c02b0d;
     }
 
     nav a{
-        font-size: 1.6rem;
-        color: #fff;
-        margin-left: 4rem;
+        font-size: 2rem;
+        color: #f9f8f4;
+        margin-left: 3rem;
         font-weight: 500;
         transition: 0.3s ease;
         border-bottom: 3px solid transparent;
     }
 
-    nav a:hover
+    nav a:hover,
     nav a.active{
         color: #c02b0d;
         border-bottom: 3px solid #c02b0d;
+    }
+
+    @media(max-width: 996px){
+        nav{
+            position: absolute;
+            top: 100%;
+            right: 0;
+            width: 40%;
+            border-left: 3px solid #fbfbfa;
+            border-bottom: 3px solid #f6f5f3;
+            border-bottom-left-radius: 2rem;
+            background-color: #ca1212;
+            border-top: 0.1rem solid rgba(181, 17, 17, 0.1);
+        }
+        nav.active{
+            display: block;
+        }
+
+        nav a{
+            display: block;
+            font-size: 2rem;
+            margin: 3rem;
+        }
+
+        nav a:hover,
+        nav a.active{
+            padding: 1rem;
+            border-radius: 0.5rem;
+            border-bottom: 0.5rem solid #b90606;
+        }
+
+        section{
+            padding: 10rem 9% 5rem;
+            min-height: 100vh;
+        }
     }
